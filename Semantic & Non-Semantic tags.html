@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semantic Navbar and Multi-Media</title>
+  <style>
+    nav {
+        background-color:rgb(0, 0, 0);
+        height:40px;
+    }
+    nav ul {
+        margin-left: 15rem;
+        padding:10px;
+        list-style:none;
+        display:flex;
+        gap:30px;  
+    }
+    nav ul li a {
+        text-decoration: none;
+        padding-bottom: 5px;
+        text-align: center;
+        font-size: 20px;
+        color: rgb(237, 94, 11);
+    }
+    section {
+        margin-top:30px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Semantic Navbar -->
+  <nav>
+    <ul>
+      <li><a href="#images">Images</a></li>
+      <li><a href="#audios">Audios</a></li>
+      <li><a href="#videos">Videos</a></li>
+    </ul>
+  </nav>
+
+  <!-- Images Section -->
+  <section class="images" id="images">
+    <h2>3 random images</h2>
+    <img src="https://picsum.photos/id/123/200/300" alt="Random Image">
+    <img src="https://picsum.photos/id/124/200/300" alt="Random Image">
+    <img src="https://picsum.photos/id/125/200/300" alt="Random Image">
+  </section>
+
+  <!-- Audios Section -->
+  <section class="audio" id="audios">
+    <h2>3 random audios</h2>
+    <audio controls>
+      <source src="http://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Kangaroo_MusiQue_-_The_Neverwritten_Role_Playing_Game.mp3" type="audio/mpeg">
+    </audio>
+    <audio controls>
+      <source src="http://commondatastorage.googleapis.com/codeskulptor-assets/Epoq-Lepidoptera.ogg" type="audio/ogg">
+    </audio>
+    <audio controls>
+      <source src="http://codeskulptor-demos.commondatastorage.googleapis.com/pang/paza-moduless.mp3" type="audio/mpeg">
+    </audio>
+  </section>
+
+  <!-- Videos Section -->
+  <section class="video" id="videos">
+    <h2>3 random videos</h2>
+    <video controls width="400">
+      <source src="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+    </video>
+    <video controls width="400">
+      <source src="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+    </video>
+    <video controls width="400">
+      <source src="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4" type="video/mp4">
+    </video>
+  </section>
+</body>
+</html>
